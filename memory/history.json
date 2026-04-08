@@ -1,0 +1,52 @@
+[
+    {
+        "candidate": "Lavanya__resume__.pdf",
+        "job_role": "ai engineer",
+        "result": {
+            "resume": "Here's the information you requested from the resume:\n\n**1. Name:**\nGUBBALA LAVANYA\n\n**2. Skills:**\n- **Technical Skills:**\n  * Language: HTML, CSS, JavaScript, Java, Python\n  * Databases: SQL, MongoDB\n  * Web Technologies: JavaScript, FastAPI\n  * Software & Tools: VS Code, Colab, Pycharm\n- **Soft Skills:**\n  * Communication\n  * Teamwork\n  * Time Management\n- **Certifications:**\n  * NPTEL Certification in Cloud Computing\n  * NPTEL certification in Data Mining\n  * Programming for Everybody in Python (Coursera)\n  * Introduction to DataScience (Cisco)\n  * Introduction to CSS and JavaScript (Udemy)\n\n**3. Experience:**\n- AI&ML Internship by AIMERS:\n  - Projects involving Visual Question Answering, Object Detection\n  - Enhancing skills in computer vision, NLP, and interactive AI Solutions\n- AIML Virtual Internship by APSCHE:\n  - Gained Knowledge in Machine Learning\n  - Data preprocessing and Model Evaluation\n- Projects:\n  - Drop and Drag Puzzle\n  - Railway Assistance Chatbot using ANN and NLP\n\n**4. Education:**\n- **Sasi Institute of Technology and Engineering** (2021-25)\n- **Sri Sai Aditya Junior College, Bhimavaram** (2019-21)\n- **Z.P High School, Yandagandi** (2019)\n- **B.Tech (AIML)** from Sasi Institute of Technology and Engineering with 8.1 CGPA",
+            "job": "python, nlp, deep learning, pytorch, transformers",
+            "match": "\nScore: 40.0%\n\nStrengths: python, nlp\n\nWeakness: transformers, deep learning, pytorch\n\nSuggestions: Improve transformers, Improve deep learning, Improve pytorch\n\nDecision: Not Shortlisted\n",
+            "decision": "Not Shortlisted"
+        }
+    },
+    {
+        "candidate": "Lavanya__resume__.pdf",
+        "job_role": "ai engineer",
+        "result": {
+            "resume": "Here's the information you requested:\n\n1. **Name**: Gubbalalavanya\n\n2. **Skills**:\n   - Language: Not specified, but mentions JavaScript, HTML, CSS, Java, and Python in the context of various skills and projects.\n   - Databases: MongoDB\n   - Web Technologies: Not specified\n   - Software & Tools: VS Code, Colab, Pycharm, FastAPI\n\n3. **Experience**:\n   - AI&ML Internship by AIMERS: \n     - Projects involved Visual Question Answering and Object Detection\n     - Enhanced skills in computer vision, NLP, and interactive AI Solutions\n   - AIML Virtual Internship by APSCHE: \n     - Gained knowledge in Machine Learning\n     - Data preprocessing and Model Evaluation\n\n   - Projects:\n     - Drop and Drag Puzzle: Not specified\n     - Railway Assistance Chatbot using ANN and NLP: \n       - Developed an AI chatbot to handle railway passenger queries efficiently\n       - System provides real-time information, improving customer service and reducing operational workload\n       - Supports multiple languages, offers text-to-speech, and speech-to-text features for accessible voice interactions\n\n4. **Education**:\n   - B.Tech (AIML)\n   - Intermediate (MPC): 8.6 CGPA\n   - Secondary school: 9.8 CGPA",
+            "job": "python, nlp, deep learning, pytorch, transformers",
+            "match": "\nScore: 40.0%\n\nStrengths: python, nlp\n\nWeakness: transformers, deep learning, pytorch\n\nSuggestions: Improve transformers, Improve deep learning, Improve pytorch\n\nDecision: Not Shortlisted\n",
+            "decision": "Not Shortlisted"
+        }
+    },
+    {
+        "candidate": "Resume_Akhil Mortha_(1).pdf",
+        "job_role": "ai engineer",
+        "result": {
+            "resume": "I need to see the resume to extract the information. Please provide the resume you'd like me to extract information from, and I'll break it down into the following categories:\n\n1. Name\n2. Skills\n3. Experience\n4. Education",
+            "job": "python, nlp, deep learning, pytorch, transformers",
+            "match": "\nScore: 0.0%\n\nStrengths: None\n\nWeakness: nlp, transformers, deep learning, pytorch, python\n\nSuggestions: Improve nlp, Improve transformers, Improve deep learning, Improve pytorch, Improve python\n\nDecision: Not Shortlisted\n",
+            "decision": "Not Shortlisted"
+        }
+    },
+    {
+        "candidate": "Lavanya__resume__.pdf",
+        "job_role": "ai engineer",
+        "result": {
+            "resume": "Here's the extracted information:\n\n**Name:** \nGubbala Lavanya\n\n**Skills:**\n\n1. **Language:**\n   - Databases\n   - Web Technologies\n   - JavaScript, FastAPI\n   - HTML, CSS, JavaScript\n   - SQL, MongoDB\n\n2. **Software & Tools:** \n   - VS Code\n   - Colab\n   - PyCharm\n\n3. **Soft Skills:**\n   - Communication\n   - Teamwork\n   - Time Management\n\n**Experience:**\n\n1. **AI&ML Internship by AIMERS:**\n   - Involved in projects involving Visual Question Answering, Object Detection\n   - Developed skills in computer vision, NLP, and interactive AI Solutions\n\n2. **AIML Virtual Internship by APSCHE:**\n   - Gained knowledge in Machine Learning\n   - Data preprocessing and Model Evaluation\n\n3. Projects:\n   - **Drop and Drag Puzzle:** (Details are not available in the provided snippet)\n   - **Railway Assistance Chatbot using ANN and NLP:**\n     - Developed an AI chatbot to handle railway passenger queries efficiently\n     - The system provides real-time information, improving customer service and reducing operational workload\n\n4. Certifications:\n   - NPTEL Certification in Cloud Computing\n   - NPTEL certification in Data Mining\n   - Programming for Everybody in Python (Coursera)\n   - Introduction to DataScience (Cisco)\n   - Introduction to CSS and JavaScript (Udemy)\n\n**Education:**\n\n1. **B.Tech (AIML) -** Gubbalalavanya935 - (CGPA not mentioned)\n\n2. **Sasi Institute of Technology and Engineering (2021-25)**\n\n3. **Sri Sai Aditya Junior College (2019-21)**\n\n4. **Z.P High School, Yandagandi (Not specified)**\n\n5. **Intermediate (MPC) -** (CGPA: 8.6)\n   - **Secondary school -** (CGPA: 9.8)",
+            "job": "python, nlp, deep learning, pytorch, transformers",
+            "match": "\nScore: 40.0%\n\nStrengths: python, nlp\n\nWeakness: transformers, deep learning, pytorch\n\nSuggestions: Improve transformers, Improve deep learning, Improve pytorch\n\nDecision: Not Shortlisted\n",
+            "decision": "Not Shortlisted"
+        }
+    },
+    {
+        "candidate": "Resume_Akhil Mortha_(1).pdf",
+        "job_role": "ai engineer",
+        "result": {
+            "resume": "I don't see a resume provided. Please paste the resume so I can extract the required information from it.",
+            "job": "python, nlp, deep learning, pytorch, transformers",
+            "match": "\nScore: 0.0%\n\nStrengths: None\n\nWeakness: nlp, transformers, deep learning, pytorch, python\n\nSuggestions: Improve nlp, Improve transformers, Improve deep learning, Improve pytorch, Improve python\n\nDecision: Not Shortlisted\n",
+            "decision": "Not Shortlisted"
+        }
+    }
+]
